@@ -17,9 +17,12 @@ build/
 *.log
 .env
 .env.*
+.vercel/
 
 # OS / editor noise
 .DS_Store
 Thumbs.db
 .vscode/
 .idea/
+
+.vercel
