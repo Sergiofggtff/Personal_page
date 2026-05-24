@@ -1,0 +1,25 @@
+# Local verification screenshots
+checks/
+
+# Generated resume extraction / preview images
+assets/extracted-*.png
+assets/resume-page-*.png
+assets/resume-preview.png
+
+# Dependency and build output folders
+node_modules/
+dist/
+build/
+.next/
+.vite/
+
+# Logs and local environment files
+*.log
+.env
+.env.*
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
